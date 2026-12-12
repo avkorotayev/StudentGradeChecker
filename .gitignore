@@ -1,0 +1,41 @@
+
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# Java archives
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated demonstration output
+data/demo-output.csv
+
+# JVM crash reports
+hs_err_pid*
+replay_pid*
