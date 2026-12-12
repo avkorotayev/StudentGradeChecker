@@ -262,6 +262,29 @@ memory allocation, garbage collection, and system load.
 The benchmark provides empirical observations rather
 than mathematical proof of asymptotic complexity.
 
+## Clean-Clone Verification
+
+The project was cloned into a separate directory
+to verify that it can be built and executed without
+depending on files from the original development
+environment.
+
+Verification included:
+
+- Cloning the GitHub repository.
+- Compiling the project using Maven.
+- Running all 97 automated JUnit tests.
+- Launching the command-line application.
+- Loading the provided synthetic dataset.
+- Generating individual and class reports.
+- Verifying sorting and persistence.
+
+The application successfully completed the
+clean-clone verification process.
+
+No additional project-specific configuration
+or external services were required.
+
 ## Project Structure
 
     StudentGradeChecker/
