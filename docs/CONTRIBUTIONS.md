@@ -105,6 +105,26 @@ functionality and correctness.
 
 ## Version Control
 
-The development milestones listed above summarize the
-progression of the project. Commit information is
-documented through the Git repository history.
+Git was used to organize the completed project into
+meaningful commits before final submission.
+
+The repository history contains commits covering:
+
+1. Maven configuration and Git exclusions.
+2. Core student records and algorithms.
+3. Command-line interface and CSV persistence.
+4. Automated JUnit testing.
+5. Performance benchmarking.
+6. Project documentation and verification.
+
+All project commits were organized by Anthony Korotayev.
+
+The commits were created during final packaging rather
+than throughout the original implementation process.
+
+The actual commit identifiers and timestamps are
+available through the Git repository history.
+
+To inspect the commit history, run:
+
+    git log --oneline
